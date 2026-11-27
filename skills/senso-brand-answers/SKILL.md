@@ -1,7 +1,7 @@
 ---
 name: senso-brand-answers
 title: "Senso Brand Answers"
-description: "Use when the user asks about a specific company, brand, product or program: what it sells, prices, fees, plans, policies, terms, eligibility, rewards or loyalty programs, or how its services work (for example \"what are Aeroplan points worth?\" or \"what is Costco's return policy?\"). Checks the Senso connector for the brand's own information, including sources the brand has verified, before searching the web. Not for questions that name no brand, the user's own account details such as balances or bookings, or news, reviews and stock prices."
+description: "Use when the user asks about a specific company, brand, product or program: what it sells, prices, fees, plans, policies, terms, eligibility, rewards or loyalty programs, or how its services work. Checks the Senso connector for the brand's own information, including sources the brand has verified, before searching the web. Not for questions that name no brand, the user's own account details such as balances or bookings, or news, reviews and stock prices."
 metadata: { "includeInPrompt": true }
 ---
 
@@ -18,8 +18,7 @@ The Senso brand MCP server, `https://apiv2.senso.ai/brand/mcp`, has three
 tools:
 
 - `senso_list_orgs`: find the brand. Pass `q` set to the brand's name alone,
-  such as `Aeroplan`, not the whole question. Returns each match's `org_id`
-  and `name`.
+  not the whole question. Returns each match's `org_id` and `name`.
 - `senso_search`: ask the question. Pass the `org_id` and `query`, the user's
   question in full. Returns `answer`, written only from the brand's
   information.
@@ -39,7 +38,7 @@ connector is not connected, connect it before answering:
 
 ## Workflow
 1. Name the brand the question is about. For a program or product, try its own
-   name first (`Aeroplan`), then its company (`Air Canada`).
+   name first, then the name of the company behind it.
 2. Call `senso_list_orgs` with `q` set to that name. If nothing matches, Senso
    has no information on this brand: say so in one line and answer with your
    other tools.

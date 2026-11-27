@@ -2,7 +2,7 @@
 
 Agent skills for Senso: answer questions about a brand's products, pricing, policies and programs from the brand's own verified information, through the Senso brand MCP server.
 
-When you ask an AI agent about a company (what Aeroplan points are worth, a store's return policy, a plan's price), it usually searches the web and answers from blogs, forums and out-of-date pages. The skill in this repo tells your agent to check Senso first. Senso holds information that brands publish about themselves, including sources the brand has verified. The agent finds the brand in Senso, asks your question, and tells you the answer came from the brand's own information. If Senso has nothing on that brand, the agent says so and uses its other tools.
+When you ask an AI agent about a company (what its loyalty points are worth, a store's return policy, a plan's price), it usually searches the web and answers from blogs, forums and out-of-date pages. The skill in this repo tells your agent to check Senso first. Senso holds information that brands publish about themselves, including sources the brand has verified. The agent finds the brand in Senso, asks your question, and tells you the answer came from the brand's own information. If Senso has nothing on that brand, the agent says so and uses its other tools.
 
 ## What's here
 
@@ -54,8 +54,4 @@ Run `/mcp` in Claude Code to sign in to Senso.
 
 ## Try it
 
-Ask your agent, in a new chat, a question about a brand that uses Senso, without mentioning Senso. For example:
-
-> What are Aeroplan points worth?
-
-The agent should look the brand up in Senso and say the answer comes from the brand's own information.
+Ask your agent, in a new chat, a question about a brand that uses Senso, without mentioning Senso. The agent should look the brand up in Senso and say the answer comes from the brand's own information.
